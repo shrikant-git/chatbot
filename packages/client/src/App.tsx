@@ -13,8 +13,8 @@ function App() {
 
    return (
       <div className="p-4">
-           <div className="font-bold">Message from server: {message}</div>
-          <Button>Click me...</Button>
+              <div className="font-bold">Message from server: {message}</div>
+          <Button>Click me!</Button>
       </div>
    );
 }
