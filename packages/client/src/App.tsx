@@ -1,5 +1,7 @@
 
 import React, { useEffect, useState } from "react";
+import './index.css';
+
 
 function App() {
     const [message, setMessage] = useState('')
@@ -10,7 +12,7 @@ function App() {
             .then(data => setMessage(data.message))
     }, [])
 
-    return <div>Message from server: {message}</div>;
+    return <div className="font-bold p-4">Message from server: {message}</div>;
 }
 
 export default App;
