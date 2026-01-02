@@ -1,24 +1,26 @@
 {
-  "name": "be-app",
-  "module": "index.ts",
-  "type": "module",
-  "private": true,
-  "scripts": {
-    "dev": "bun run index"
-  },
-  "devDependencies": {
-    "@types/bun": "latest",
-    "@types/express": "^5.0.6",
-    "concurrently": "^9.2.1"
-  },
-  "peerDependencies": {
-    "typescript": "^5"
-  },
-  "workspaces": [
-    "packages/client",
-    "packages/server"
-  ],
-  "dependencies": {
-    "express": "^5.2.1"
-  }
+   "name": "be-app",
+   "module": "index.ts",
+   "type": "module",
+   "private": true,
+   "scripts": {
+      "dev": "bun run index",
+      "format": "prettier --write ."
+   },
+   "devDependencies": {
+      "@types/bun": "latest",
+      "@types/express": "^5.0.6",
+      "concurrently": "^9.2.1",
+      "prettier": "^3.7.4"
+   },
+   "peerDependencies": {
+      "typescript": "^5"
+   },
+   "workspaces": [
+      "packages/client",
+      "packages/server"
+   ],
+   "dependencies": {
+      "express": "^5.2.1"
+   }
 }
